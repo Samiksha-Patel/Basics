@@ -1,0 +1,14 @@
+h1{
+    color: #3d1717;
+    background-color: aquamarine;
+    text-align: center;
+}
+.center-img{
+    display: block;
+    margin: auto;
+}
+.center a{
+    text-align: center;
+    font-size: 22px;
+    padding: 550px; 
+}

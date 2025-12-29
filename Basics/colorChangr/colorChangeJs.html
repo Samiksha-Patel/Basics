@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="text-align: center;">
+    <h1 style="color:green;">
+        Welcome to the Samiksha's world!   
+    </h1>
+    <h3>
+        Click on button to change the background color
+    </h3>
+    <button onclick="myFunc()">Click here</button>
+    <h2 id="sam" style="color: green;"></h2>
+
+    <script>
+        let result=document.getElementById("sam");
+        function changeColor(color){
+            document.body.style.background=color;
+        }
+
+        function myFunc(){
+            changeColor('aqua');
+            result.innerHTML="Background Color changed";
+        }
+    </script>
+</body>
+</html>
